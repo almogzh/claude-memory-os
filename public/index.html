@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Claude Memory OS</title>
+    <link rel="icon" href="img/favicon.svg" />
+    <link rel="stylesheet" href="fonts/fonts.css" />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/desktop.css" />
+    <link rel="stylesheet" href="css/window.css" />
+    <link rel="stylesheet" href="css/apps.css" />
+  </head>
+  <body>
+    <!-- Boot / login splash -->
+    <div id="boot" class="boot">
+      <div class="boot-logo" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="64" height="64">
+          <use href="#logo-mark" />
+        </svg>
+      </div>
+      <div class="boot-title">Claude Memory OS</div>
+      <div class="boot-bar"><span></span></div>
+      <div class="boot-sub">Loading your memories, works and projects…</div>
+    </div>
+
+    <!-- Console -->
+    <div id="desktop" class="console" hidden>
+      <div class="wallpaper" aria-hidden="true"></div>
+
+      <header id="topbar" class="topbar">
+        <div class="tb-start">
+          <button class="tb-logo" id="appleMenuBtn" title="About">
+            <svg viewBox="0 0 64 64" width="18" height="18"><use href="#logo-mark" /></svg>
+          </button>
+          <span class="tb-name">Claude Memory OS</span>
+        </div>
+        <div class="tb-end">
+          <button class="tb-btn" id="themeToggle" title="Dark / light mode"></button>
+          <button class="tb-btn" id="spotlightBtn" title="Search (Ctrl+K)"></button>
+          <span class="tb-clock" id="clock"></span>
+        </div>
+      </header>
+
+      <!-- Home screen: greeting + launcher tiles -->
+      <main id="homeScreen" class="home-screen">
+        <div class="hs-head">
+          <h1 id="hsGreeting"></h1>
+          <p id="hsDate"></p>
+        </div>
+        <div id="homeGrid" class="tile-grid"></div>
+        <p class="hs-hint">Click a tile to open · Esc goes home · Ctrl+K to search</p>
+      </main>
+
+      <!-- Full-screen app views -->
+      <section id="appLayer" class="app-layer"></section>
+
+      <!-- Spotlight overlay -->
+      <div id="spotlight" class="spotlight" hidden>
+        <div class="spotlight-box">
+          <div class="spotlight-input">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="7" /><path d="M21 21l-4.3-4.3" />
+            </svg>
+            <input id="spotlightInput" type="text" placeholder="Search memories and works…" autocomplete="off" />
+          </div>
+          <div id="spotlightResults" class="spotlight-results"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Shared SVG defs -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <symbol id="logo-mark" viewBox="0 0 64 64">
+          <path
+            d="M32 6C18 6 8 16 8 30c0 10 6 16 12 19 3 1.5 4 3 4 6v3h16v-3c0-3 1-4.5 4-6 6-3 12-9 12-19C56 16 46 6 32 6z"
+            fill="currentColor"
+          />
+          <circle cx="24" cy="28" r="3.4" fill="var(--wp-base, #fff)" />
+          <circle cx="40" cy="28" r="3.4" fill="var(--wp-base, #fff)" />
+        </symbol>
+      </defs>
+    </svg>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

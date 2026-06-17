@@ -1,0 +1,112 @@
+/* Full-screen app views (Console shell) + the shared in-app layout. */
+.app-layer {
+  position: absolute;
+  inset: 44px 0 0 0; /* below topbar */
+  z-index: 1000;
+  pointer-events: none;
+}
+
+.app-view {
+  position: absolute;
+  inset: 0;
+  display: none;
+  flex-direction: column;
+  background: var(--window-bg);
+  pointer-events: auto;
+}
+.app-view.shown {
+  display: flex;
+  animation: viewin 0.24s ease;
+}
+@keyframes viewin {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* App bar: back home + app identity */
+.app-bar {
+  flex: 0 0 auto;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 16px;
+  background: var(--glass);
+  border-bottom: 2px solid var(--ink);
+}
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 14px 6px 16px;
+  border-radius: 11px;
+  background: var(--glass-2);
+  border: 2px solid var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+  box-shadow: 2px 2px 0 rgba(34, 26, 16, 0.8);
+  transition: transform 0.13s ease, box-shadow 0.13s ease, background 0.13s ease;
+}
+[data-theme='dark'] .back-btn { box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.55); }
+.back-btn:hover {
+  background: var(--accent-soft);
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 rgba(34, 26, 16, 0.8);
+}
+.back-btn:active {
+  transform: translate(0, 0);
+  box-shadow: 1px 1px 0 rgba(34, 26, 16, 0.8);
+}
+.back-ic { display: flex; }
+.ab-glyph {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  border: 2px solid var(--ink);
+  margin-inline-start: 4px;
+}
+.ab-glyph .ic { color: #fff; }
+.ab-title {
+  font-size: 16.5px;
+  font-weight: 700;
+}
+.ab-spacer { flex: 1; }
+
+/* App content host (apps scroll inside) */
+.app-view-body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  position: relative;
+}
+
+/* Generic two-pane app layout (sidebar + content) */
+.app {
+  display: flex;
+  height: 100%;
+  min-height: 0;
+}
+.app-sidebar {
+  flex: 0 0 230px;
+  border-inline-start: 2px solid var(--ink);
+  background: var(--sidebar-bg);
+  overflow: auto;
+  padding: 14px 12px;
+}
+.app-main {
+  flex: 1;
+  min-width: 0;
+  overflow: auto;
+}
+.app-single {
+  height: 100%;
+  overflow: auto;
+}
+
+/* Content width comfort on huge screens */
+.app-main > .app-header,
+.app-main > .toolbar {
+  max-width: 1100px;
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "session-2026-06-14-1610",
+    "date": "2026-06-14T16:10:00",
+    "metadata": {
+      "topic": "Shipped the TaskFlow calendar view behind a feature flag",
+      "type": "session-summary",
+      "tags": ["taskflow", "calendar", "feature-flag", "react"],
+      "chunk_text": "Built the month/week calendar view for TaskFlow, wired it to the existing tasks API, and put it behind a flag for staged rollout. Added drag-to-reschedule and verified timezone handling."
+    }
+  },
+  {
+    "id": "session-2026-06-11-0930",
+    "date": "2026-06-11T09:30:00",
+    "metadata": {
+      "topic": "Recipe Box: offline search moved into a Web Worker",
+      "type": "session-summary",
+      "tags": ["recipe-box", "pwa", "web-worker", "performance"],
+      "chunk_text": "Moved full-text recipe search off the main thread into a Web Worker so the UI stays smooth on large recipe sets. Indexed titles and ingredients; search now returns in under 10ms locally."
+    }
+  },
+  {
+    "id": "session-2026-06-07-2015",
+    "date": "2026-06-07T20:15:00",
+    "metadata": {
+      "topic": "DevBlog: hit Lighthouse 100 and added RSS",
+      "type": "session-summary",
+      "tags": ["devblog", "astro", "performance", "rss"],
+      "chunk_text": "Tuned the Astro build to reach Lighthouse 100 across all categories. Generated an RSS feed and sitemap at build time, and fixed a layout shift on the post header image."
+    }
+  },
+  {
+    "id": "session-2026-06-03-1145",
+    "date": "2026-06-03T11:45:00",
+    "metadata": {
+      "topic": "TaskFlow billing: integrated Stripe checkout",
+      "type": "session-summary",
+      "tags": ["taskflow", "stripe", "billing", "node"],
+      "chunk_text": "Added Stripe Checkout and a webhook handler for subscription lifecycle events. Stored plan state in Postgres and gated premium features behind it. Tested the full upgrade and cancel flow."
+    }
+  },
+  {
+    "id": "session-2026-05-28-1730",
+    "date": "2026-05-28T17:30:00",
+    "metadata": {
+      "topic": "Pixel Quest: dialogue system driven by JSON",
+      "type": "session-summary",
+      "tags": ["pixel-quest", "godot", "gamedev", "dialogue"],
+      "chunk_text": "Built a data-driven dialogue system in Godot that reads branching conversations from JSON. Added a typewriter effect and choice buttons, and hooked it into the first NPC."
+    }
+  },
+  {
+    "id": "session-2026-05-22-1000",
+    "date": "2026-05-22T10:00:00",
+    "metadata": {
+      "topic": "Design system: extracted shared color tokens",
+      "type": "session-summary",
+      "tags": ["design-system", "css", "tokens", "refactor"],
+      "chunk_text": "Pulled repeated colors and spacing into CSS custom properties shared across Recipe Box and DevBlog. Documented the type ramp and the 8px spacing scale in Storybook."
+    }
+  }
+]

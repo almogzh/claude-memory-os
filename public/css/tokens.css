@@ -1,0 +1,97 @@
+/* Design tokens — "Neo-Playful": solid surfaces, thick ink borders,
+   hard offset shadows, bold warm palette. Light (cream) is the default,
+   dark is a deep-plum night variant. */
+:root,
+[data-theme='light'] {
+  --font-rubik: 'Rubik', 'Segoe UI', 'Heebo', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Consolas', monospace;
+
+  /* Cream paper base + warm ink */
+  --wp-base: #f6eedd;
+  --ink: #221a10;
+  --text: #221a10;
+  --text-2: #564c3a;
+  --text-3: #837762;
+
+  /* Single warm accent — punchy amber */
+  --accent: #ffa01c;
+  --accent-2: #ffc94d;
+  --accent-soft: #ffe7b0;
+  --accent-line: #221a10;
+
+  /* Hairlines for inner separators (outer borders use --ink directly) */
+  --line: rgba(34, 26, 16, 0.16);
+  --line-strong: rgba(34, 26, 16, 0.38);
+
+  /* Solid surfaces (legacy "glass" names kept — no blur anywhere) */
+  --glass: #fbf5e7;
+  --glass-2: #fffaee;
+  --glass-hover: #ffefc9;
+  --glass-border: var(--ink);
+  --blur: 0px;
+
+  --menubar-bg: #fbf4e4;
+  --window-bg: #fdf8ec;
+  --window-solid: #fdf8ec;
+  --sidebar-bg: #f5edda;
+  --titlebar-grad: transparent;
+
+  /* Hard offset shadows — the neo signature */
+  --shadow-win: 10px 10px 0 rgba(34, 26, 16, 0.85);
+  --shadow-dock: 7px 7px 0 rgba(34, 26, 16, 0.85);
+  --shadow-card: 4px 4px 0 rgba(34, 26, 16, 0.8);
+  --shadow-tile: 3px 3px 0 rgba(34, 26, 16, 0.8);
+
+  --radius-win: 16px;
+  --radius-card: 16px;
+  --radius-dock: 20px;
+  --radius-tile: 14px;
+
+  /* Domain hues — saturated, toy-like */
+  --c-user-1: #8b7bff;   --c-user-2: #b3a8ff;
+  --c-feedback-1: #ffa01c; --c-feedback-2: #ffc94d;
+  --c-reference-1: #1fc77c; --c-reference-2: #5fe3a8;
+  --c-pentest-1: #ff6257;  --c-pentest-2: #ff9b8a;
+  --c-project-1: #3f8eff;  --c-project-2: #7fb0ff;
+  --c-works-1: #b566ff;    --c-works-2: #d49cff;
+
+  --traffic-red: #ff5f57;
+  --traffic-yellow: #febc2e;
+  --traffic-green: #28c840;
+
+  --grain: 0;
+}
+
+[data-theme='dark'] {
+  --wp-base: #181322;
+  --ink: #0b0813;
+  --text: #f4efff;
+  --text-2: #c3bbd6;
+  --text-3: #8f86a6;
+
+  --accent: #ffb03a;
+  --accent-2: #ffc94d;
+  --accent-soft: rgba(255, 176, 58, 0.2);
+  --accent-line: #0b0813;
+
+  --line: rgba(244, 239, 255, 0.14);
+  --line-strong: rgba(244, 239, 255, 0.3);
+
+  --glass: #251e33;
+  --glass-2: #2a2238;
+  --glass-hover: #362c48;
+  --glass-border: var(--ink);
+
+  --menubar-bg: #201a2c;
+  --window-bg: #241d31;
+  --window-solid: #241d31;
+  --sidebar-bg: #1f1929;
+  --titlebar-grad: transparent;
+
+  --shadow-win: 10px 10px 0 rgba(0, 0, 0, 0.65);
+  --shadow-dock: 7px 7px 0 rgba(0, 0, 0, 0.6);
+  --shadow-card: 4px 4px 0 rgba(0, 0, 0, 0.55);
+  --shadow-tile: 3px 3px 0 rgba(0, 0, 0, 0.55);
+
+  --grain: 0;
+}

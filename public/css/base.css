@@ -1,0 +1,192 @@
+/* Reset + base typography — Neo-Playful. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-rubik);
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--text);
+  background: var(--wp-base);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  user-select: none;
+}
+
+button {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+input {
+  font-family: inherit;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--ink);
+}
+
+/* Custom scrollbars — chunky, friendly. */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(130, 118, 96, 0.5);
+  border-radius: 10px;
+  border: 3px solid transparent;
+  background-clip: padding-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+  background-clip: padding-box;
+}
+
+/* Boot splash */
+.boot {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  background: var(--wp-base);
+  transition: opacity 0.6s ease;
+}
+.boot.fade {
+  opacity: 0;
+  pointer-events: none;
+}
+.boot-logo {
+  color: var(--accent);
+  animation: bootpulse 1.8s ease-in-out infinite;
+}
+.boot-title {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+.boot-sub {
+  font-size: 14.5px;
+  color: var(--text-2);
+}
+.boot-bar {
+  width: 240px;
+  height: 12px;
+  border-radius: 99px;
+  background: var(--glass-2);
+  border: 2px solid var(--ink);
+  overflow: hidden;
+}
+.boot-bar span {
+  display: block;
+  height: 100%;
+  width: 30%;
+  border-radius: 99px;
+  background: var(--accent);
+  animation: bootbar 1.4s ease-in-out infinite;
+}
+@keyframes bootbar {
+  0% { transform: translateX(120%); width: 30%; }
+  50% { width: 60%; }
+  100% { transform: translateX(-330%); width: 30%; }
+}
+@keyframes bootpulse {
+  0%, 100% { transform: scale(1) rotate(-2deg); opacity: 0.85; }
+  50% { transform: scale(1.08) rotate(2deg); opacity: 1; }
+}
+
+/* Inline icons */
+.ic {
+  display: block;
+  flex: 0 0 auto;
+}
+.glyph .ic,
+.stat-ic .ic,
+.side-ic .ic,
+.sp-ic .ic,
+.proj-ic .ic,
+.proj-hero-ic .ic,
+.proj-chip-ic .ic {
+  color: #fff;
+}
+
+/* Spinner */
+.spinner {
+  width: 18px;
+  height: 18px;
+  border: 3px solid var(--line-strong);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  flex: 0 0 auto;
+}
+.loading-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 22px 22px;
+  color: var(--text-2);
+  font-size: 15px;
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Generic helpers */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 11px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  background: var(--accent-soft);
+  border: 1.5px solid var(--ink);
+  color: var(--text);
+  white-space: nowrap;
+}
+.muted {
+  color: var(--text-2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}

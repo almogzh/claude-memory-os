@@ -1,0 +1,14 @@
+{
+  "name": "claude-memory-os",
+  "version": "1.0.0",
+  "description": "A local, macOS-style dashboard over your Claude Code memory files, projects and Pinecone work sessions. Zero dependencies.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "fonts": "node scripts/fetch-fonts.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

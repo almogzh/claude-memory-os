@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-06-15",
+  "categories": [
+    { "id": "releases", "label": "Releases & News", "iconName": "sparkle", "c1": "#f5a623", "c2": "#ff8a5c" },
+    { "id": "skills", "label": "Featured Skills", "iconName": "memories", "c1": "#7c83ff", "c2": "#a6abff" },
+    { "id": "influencers", "label": "Creators & Voices", "iconName": "user", "c1": "#34d399", "c2": "#6ee7b7" }
+  ],
+  "sources": [
+    { "name": "Anthropic — News", "url": "https://www.anthropic.com/news", "type": "official", "note": "Product announcements and releases" },
+    { "name": "Claude Code — Docs", "url": "https://docs.claude.com/en/docs/claude-code/overview", "type": "official", "note": "Official documentation" },
+    { "name": "Claude Code — GitHub (releases)", "url": "https://github.com/anthropics/claude-code/releases", "type": "official", "note": "Official release list" },
+    { "name": "Claude Code — Changelog", "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md", "type": "official", "note": "Every version, line by line" },
+    { "name": "awesome-claude-code (hesreallyhim)", "url": "https://github.com/hesreallyhim/awesome-claude-code", "type": "community", "note": "The leading curated collection" },
+    { "name": "awesome-agent-skills (VoltAgent)", "url": "https://github.com/VoltAgent/awesome-agent-skills", "type": "community", "note": "A large library of agent skills" },
+    { "name": "Simon Willison", "url": "https://simonwillison.net", "type": "creator", "note": "Respected voice on AI dev tooling" },
+    { "name": "IndyDevDan", "url": "https://www.youtube.com/@indydevdan", "type": "creator", "note": "Advanced Claude Code content" }
+  ],
+  "items": [
+    {
+      "id": "demo-1",
+      "category": "releases",
+      "title": "This is demo content",
+      "summary": "The News page is updated on demand. Replace data/news.json with your own feed, or wire it to a script that fetches the latest. The items below are placeholders so you can see the layout.",
+      "url": "https://github.com/anthropics/claude-code",
+      "source": "Claude Memory OS",
+      "date": "2026-06-15",
+      "tags": ["demo", "getting-started"]
+    },
+    {
+      "id": "demo-2",
+      "category": "releases",
+      "title": "Claude Code Changelog",
+      "summary": "Follow the official changelog for every Claude Code release — new commands, MCP improvements, IDE integrations, and fixes.",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+      "source": "GitHub",
+      "date": "2026-06-10",
+      "tags": ["claude-code", "changelog"]
+    },
+    {
+      "id": "demo-3",
+      "category": "skills",
+      "title": "awesome-agent-skills",
+      "summary": "A curated, community-maintained collection of agent skills compatible with Claude Code and other coding agents. A good place to discover and share skills.",
+      "url": "https://github.com/VoltAgent/awesome-agent-skills",
+      "source": "VoltAgent",
+      "date": "2026-06-08",
+      "tags": ["skills", "community", "awesome-list"]
+    },
+    {
+      "id": "demo-4",
+      "category": "skills",
+      "title": "awesome-claude-code",
+      "summary": "The leading curated directory of Claude Code commands, hooks, skills, and workflows. Browse it for ideas and ready-to-use building blocks.",
+      "url": "https://github.com/hesreallyhim/awesome-claude-code",
+      "source": "hesreallyhim",
+      "date": "2026-06-05",
+      "tags": ["claude-code", "curated"]
+    },
+    {
+      "id": "demo-5",
+      "category": "influencers",
+      "title": "Simon Willison on AI tooling",
+      "summary": "Long-running, practical writing about LLM tools, agents, and developer workflows — a reliable signal in a noisy space.",
+      "url": "https://simonwillison.net",
+      "source": "Simon Willison",
+      "date": "2026-06-02",
+      "tags": ["creator", "ai-tools"]
+    },
+    {
+      "id": "demo-6",
+      "category": "influencers",
+      "title": "IndyDevDan — advanced workflows",
+      "summary": "Video walkthroughs of advanced Claude Code patterns and multi-agent workflows. Useful when you want to go beyond the basics.",
+      "url": "https://www.youtube.com/@indydevdan",
+      "source": "YouTube",
+      "date": "2026-05-30",
+      "tags": ["creator", "video", "workflows"]
+    }
+  ]
+}

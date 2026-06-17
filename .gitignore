@@ -1,0 +1,16 @@
+node_modules/
+.playwright-mcp/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Screenshots / scratch
+v-*.png
+v-*.jpg
+
+# Secrets — never commit
+.env
+*.env
+pinecone.env
+lib/_pinecone_dump.txt
