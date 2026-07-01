@@ -7,7 +7,9 @@ Claude Code can keep a file-based memory (`~/.claude/.../memory/*.md`) and a Pin
 index of past session summaries. **Claude Memory OS** reads that data and presents it
 as a friendly desktop you open in your browser: a launcher of live tiles, each opening
 a full-screen app — Projects, Memories, Works (a timeline of past sessions), Strategy,
-News, and a `Ctrl+K` Spotlight search across all of it.
+News, Skills (your installed Claude Code skills, with plain-language explanations),
+Workflows (a prompt composer for the workflow-tactics skill), and a `Ctrl+K` Spotlight
+search across all of it.
 
 It ships with **demo data** so it runs out of the box, then points at your real data
 with two environment variables.
@@ -15,6 +17,8 @@ with two environment variables.
 - 🖥️ macOS-style shell — boot splash, top bar, live tiles, full-screen apps, dark mode
 - 🧠 Reads your memory markdown files (profile, rules, projects, references)
 - 🕘 Works timeline from your Pinecone session index (optional)
+- 🧩 Skills app — browses your installed skills with a copy-the-trigger button
+- 🧵 Workflows app — an honest prompt composer for `workflow-tactics` (never runs anything)
 - 🔍 Spotlight search — local keyword + semantic (Pinecone) in one box
 - 🔒 100% local, read-only, zero dependencies, key never reaches the browser
 
@@ -47,6 +51,7 @@ copied or moved, it's read in place.
 |---|---|---|
 | `CLAUDE_OS_MEMORY_DIR` | Folder of your `*.md` memory files | bundled `demo/memory` |
 | `CLAUDE_OS_STRATEGY` | Your `strategy.md` file | bundled `demo/strategy.md` |
+| `CLAUDE_OS_SKILLS_DIR` | Folder of your installed skills (each with a `SKILL.md`) | bundled `demo/skills` |
 | `CLAUDE_OS_PINECONE_ENV` | `.env` file holding your Pinecone key | `~/.claude/pinecone.env` |
 | `CLAUDE_OS_PROJECT_ROOTS` | Extra folders the "open folder" button may reveal (path-delimited) | memory dir only |
 | `CLAUDE_OS_PORT` | Port to listen on | `4747` |

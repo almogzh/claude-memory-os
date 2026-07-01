@@ -17,6 +17,10 @@ const PATHS = {
     '<circle cx="12" cy="12" r="9"/><path d="M12 11v5.2"/><circle cx="12" cy="7.6" r="1.05" fill="currentColor" stroke="none"/>',
   news:
     '<path d="M16.5 8.5H19a1 1 0 0 1 1 1V18a2.5 2.5 0 0 1-2.5 2.5H6.5A2.5 2.5 0 0 1 4 18V5.2a.8.8 0 0 1 .8-.8h10.9a.8.8 0 0 1 .8.8z"/><path d="M7.4 8.6h6M7.4 12h6M7.4 15.4h3.4"/>',
+  skills:
+    '<rect x="4.6" y="4.6" width="9.4" height="9.4" rx="1.8"/><path d="M16.4 6.6h2.2a.8.8 0 0 1 .8.8v2.2M19.4 14.2v3.4a1.8 1.8 0 0 1-1.8 1.8h-3.4"/><path d="M9.3 7.2l.7 1.7 1.7.7-1.7.7-.7 1.7-.7-1.7-1.7-.7 1.7-.7z"/>',
+  workflows:
+    '<circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M8.2 6h3.4a2 2 0 0 1 2 2v0a2 2 0 0 0 2 2H16M8.2 18h3.4a2 2 0 0 0 2-2v0a2 2 0 0 1 2-2H16"/>',
 
   // --- Per-project ---
   layers: '<path d="M12 3 3 7.8l9 4.8 9-4.8L12 3Z"/><path d="M3 12.2l9 4.8 9-4.8"/><path d="M3 16.4l9 4.8 9-4.8"/>',

@@ -21,6 +21,8 @@ export const api = {
   works: () => get('/api/works'),
   strategy: () => get('/api/strategy'),
   news: () => get('/api/news'),
+  skills: () => get('/api/skills'),
+  workflows: () => get('/api/workflows'),
   search: (q) => post('/api/search', { q }),
   open: (path) => post('/api/open', { path }),
 };

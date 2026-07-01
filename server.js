@@ -11,6 +11,8 @@ import { fileURLToPath } from 'node:url';
 import { PORT, PATHS, PROJECT_ROOTS } from './lib/config.js';
 import * as store from './lib/memory-store.js';
 import * as pinecone from './lib/pinecone.js';
+import * as skillsStore from './lib/skills-store.js';
+import * as workflowsStore from './lib/workflows-store.js';
 import { humanizeAll, humanizeProject } from './lib/humanize.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -157,6 +159,19 @@ async function handleApi(req, res, pathname, query) {
     } catch {
       return sendJSON(res, 200, { ok: true, version: 1, lastUpdated: null, categories: [], sources: [], items: [] });
     }
+  }
+
+  if (pathname === '/api/skills') {
+    return sendJSON(res, 200, {
+      ok: true,
+      categories: skillsStore.listCategories(),
+      items: skillsStore.listSkills(),
+    });
+  }
+
+  if (pathname === '/api/workflows') {
+    const items = await workflowsStore.getWorkflowRuns({ limit: 200 });
+    return sendJSON(res, 200, { ok: true, items, status: pinecone.status() });
   }
 
   if (pathname === '/api/open' && req.method === 'POST') {

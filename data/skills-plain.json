@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "note": "Plain-language explanation for each skill + its category, for people who don't read code. Keyed by skill id. Shown as the main text on the card in the Skills app; the full technical description is revealed on click. categories = the sidebar category definitions (in order); categoryOf = each skill's category. Skills with no entry here fall back to their SKILL.md description and the 'other' category — so this works out of the box for your own skills too.",
+  "categories": [
+    { "id": "engineering", "label": "Engineering", "icon": "os", "c1": "#5b8cff", "c2": "#8ab0ff" },
+    { "id": "writing", "label": "Writing", "icon": "book", "c1": "#34d399", "c2": "#6ee7b7" },
+    { "id": "design", "label": "Design", "icon": "palette", "c1": "#fb7185", "c2": "#fda4af" },
+    { "id": "data", "label": "Data", "icon": "layers", "c1": "#22d3ee", "c2": "#67e8f9" },
+    { "id": "productivity", "label": "Productivity", "icon": "ruler", "c1": "#a78bfa", "c2": "#c4b5fd" }
+  ],
+  "categoryOf": {
+    "code-review": "engineering",
+    "test-writer": "engineering",
+    "api-scaffold": "engineering",
+    "blog-draft": "writing",
+    "release-notes": "writing",
+    "ui-polish": "design",
+    "data-explore": "data",
+    "standup-notes": "productivity"
+  },
+  "explanations": {
+    "code-review": "Reads the changes you just made and gives you back a ranked list of problems — real bugs, security risks, and messy bits — worst first, before you save them for good.",
+    "test-writer": "Writes the little checks that prove your code works, so if something breaks later you find out right away instead of by surprise.",
+    "api-scaffold": "Sets up a new 'address' your app can talk to over the internet, with the safety checks and plumbing already wired in the way the rest of the project expects.",
+    "blog-draft": "Takes your rough notes and shapes them into a proper article — a title, an opening that pulls people in, tidy sections, and a closing line — ready for you to edit.",
+    "release-notes": "Looks at everything that changed since the last version and writes a short, friendly 'what's new' list your users can actually understand.",
+    "ui-polish": "Goes over a screen and fixes the small things — spacing, colors, how it looks on a phone — to make it feel more finished, without rebuilding it.",
+    "data-explore": "Opens a spreadsheet or table and gives you a quick lay-of-the-land — how big it is, what's in each column, what's missing — so you know what you're dealing with.",
+    "standup-notes": "Turns what you actually worked on into a three-line update — did, next, blockers — for your team's daily check-in."
+  }
+}
